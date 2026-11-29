@@ -1221,7 +1221,7 @@ pre code {
   transition: all 0.2s ease-in-out;
 }
 .links-of-author a::before {
-  background: #39c7e2;
+  background: #ff55ba;
   display: inline-block;
   margin-right: 3px;
   transform: translateY(-2px);
@@ -3030,6 +3030,38 @@ header.header .site-brand-container {
 }
 .project-row--mint {
   background: #e6f4f2;
+}
+.project-summary {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  min-height: 230px;
+  padding: clamp(1.5rem, 3vw, 3rem);
+  gap: clamp(2rem, 5vw, 5rem);
+  box-sizing: border-box;
+  font-family: Inter, "Helvetica Neue", Arial, sans-serif;
+  text-align: left;
+}
+.project-summary h2,
+.project-summary p {
+  margin: 0;
+  color: #1d3035;
+  font-size: clamp(1.25rem, 2vw, 2rem);
+  font-weight: 400;
+  line-height: 1.35;
+}
+.project-summary a {
+  color: inherit;
+  border: 0;
+}
+.project-summary a:hover {
+  text-decoration: underline;
+}
+@media (max-width: 767px) {
+  .project-summary {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    min-height: 0;
+  }
 }
 .project-visual {
   display: grid;
