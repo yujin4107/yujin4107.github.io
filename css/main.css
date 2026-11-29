@@ -1221,7 +1221,7 @@ pre code {
   transition: all 0.2s ease-in-out;
 }
 .links-of-author a::before {
-  background: #78ff2f;
+  background: #1f6a16;
   display: inline-block;
   margin-right: 3px;
   transform: translateY(-2px);
@@ -3026,7 +3026,7 @@ header.header .site-brand-container {
 .projects-heading h1 {
   margin: 0;
   color: #243840;
-  font-family: Inter, "Helvetica Neue", Arial, sans-serif;
+  font-family: "Times New Roman", Times, serif;
   font-size: clamp(1.8rem, 3vw, 2.6rem);
   font-weight: 500;
 }
@@ -3054,16 +3054,23 @@ header.header .site-brand-container {
   padding: clamp(1.5rem, 3vw, 3rem);
   gap: clamp(2rem, 5vw, 5rem);
   box-sizing: border-box;
-  font-family: Inter, "Helvetica Neue", Arial, sans-serif;
+  font-family: "Times New Roman", Times, serif;
   text-align: left;
 }
 .project-summary h2,
 .project-summary p {
   margin: 0;
   color: #1d3035;
-  font-size: clamp(1.25rem, 2vw, 2rem);
   font-weight: 400;
   line-height: 1.35;
+}
+.project-summary h2 {
+  font-family: "Times New Roman", Times, serif;
+  font-size: clamp(1.75rem, 2.25vw, 2.25rem);
+}
+.project-summary p {
+  font-family: "Times New Roman", Times, serif;
+  font-size: clamp(1.25rem, 1.75vw, 1.75rem);
 }
 .project-summary a {
   color: inherit;
