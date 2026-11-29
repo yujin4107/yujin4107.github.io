@@ -1221,7 +1221,7 @@ pre code {
   transition: all 0.2s ease-in-out;
 }
 .links-of-author a::before {
-  background: #21ffe3;
+  background: #373208;
   display: inline-block;
   margin-right: 3px;
   transform: translateY(-2px);
@@ -3020,9 +3020,12 @@ header.header .site-brand-container {
   margin: 0 0 3rem;
   transform: translateX(-50%);
 }
+.post-block:has(.projects-showcase) {
+  padding-top: 0;
+}
 .projects-heading {
   display: grid;
-  min-height: 7rem;
+  min-height: 5cm;
   place-items: center;
   background: #fff;
 }
