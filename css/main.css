@@ -1221,7 +1221,7 @@ pre code {
   transition: all 0.2s ease-in-out;
 }
 .links-of-author a::before {
-  background: #1f6a16;
+  background: #21ffe3;
   display: inline-block;
   margin-right: 3px;
   transform: translateY(-2px);
@@ -3014,8 +3014,11 @@ header.header .site-brand-container {
   color: #fff;
 }
 .projects-showcase {
+  position: relative;
+  left: 50%;
   width: 100vw;
-  margin: 0 calc(50% - 50vw) 3rem;
+  margin: 0 0 3rem;
+  transform: translateX(-50%);
 }
 .projects-heading {
   display: grid;
@@ -3064,13 +3067,13 @@ header.header .site-brand-container {
   font-weight: 400;
   line-height: 1.35;
 }
-.project-summary h2 {
+.post-body .project-summary h2 {
   font-family: "Times New Roman", Times, serif;
-  font-size: clamp(1.75rem, 2.25vw, 2.25rem);
+  font-size: clamp(2rem, 2.5vw, 2.5rem);
 }
-.project-summary p {
+.post-body .project-summary p {
   font-family: "Times New Roman", Times, serif;
-  font-size: clamp(1.25rem, 1.75vw, 1.75rem);
+  font-size: clamp(1.5rem, 2vw, 2rem);
 }
 .project-summary a {
   color: inherit;
