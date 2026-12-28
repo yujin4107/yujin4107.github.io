@@ -1221,7 +1221,7 @@ pre code {
   transition: all 0.2s ease-in-out;
 }
 .links-of-author a::before {
-  background: #ff94ff;
+  background: #ff3893;
   display: inline-block;
   margin-right: 3px;
   transform: translateY(-2px);
@@ -2719,7 +2719,8 @@ body:has(.profile-home) .back-to-top {
 }
 .post-body .profile-home {
   width: 86vw;
-  margin: 0 auto 5rem;
+  max-width: 1200px;
+  margin: 0 0 5rem;
   position: relative;
   left: 50%;
   transform: translateX(-50%);
@@ -2743,7 +2744,7 @@ body:has(.profile-home) .back-to-top {
   line-height: 1.65;
   color: #353535;
 }
-.post-body .profile-home .home-introduction {
+.post-body .profile-home .profile-intro {
   display: grid;
   grid-template-columns: 44% 50%;
   gap: 6%;
@@ -2761,7 +2762,7 @@ body:has(.profile-home) .back-to-top {
   margin-top: clamp(64px, 10vw, 150px);
 }
 @media (max-width: 767px) {
-  .post-body .profile-home .home-introduction {
+  .post-body .profile-home .profile-intro {
     grid-template-columns: 1fr;
     gap: 2rem;
   }
