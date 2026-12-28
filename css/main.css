@@ -1221,7 +1221,7 @@ pre code {
   transition: all 0.2s ease-in-out;
 }
 .links-of-author a::before {
-  background: #c93b6b;
+  background: #ff94ff;
   display: inline-block;
   margin-right: 3px;
   transform: translateY(-2px);
@@ -2710,30 +2710,64 @@ header.header {
 header.header .site-brand-container {
   padding: 0;
 }
-.home-introduction {
-  display: grid;
-  min-height: calc(100vh - 10rem);
-  place-items: start center;
-  align-content: start;
-  gap: 0.35rem;
-  padding-top: 0.75rem;
-  text-align: center;
+body:has(.profile-home) .sidebar-toggle,
+body:has(.profile-home) .back-to-top {
+  display: none !important;
 }
-.home-introduction p {
-  max-width: 42rem;
+.post-block:has(.profile-home) > .post-header {
+  display: none;
+}
+.post-body .profile-home {
+  width: 86vw;
+  margin: 0 auto 5rem;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: left;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #161616;
+}
+.post-body .profile-home h1,
+.post-body .profile-home h2 {
+  font-family: inherit;
+  margin: 0 0 1rem;
+  font-size: clamp(26px, 2.4vw, 36px);
+  font-weight: 400;
+  line-height: 1.25;
+  border: none;
+  padding: 0;
+}
+.post-body .profile-home p {
   margin: 0;
-  color: #243840;
-  font-family: Inter, "Helvetica Neue", Arial, sans-serif;
-  font-size: clamp(2rem, 3.2vw, 3.6rem);
-  font-weight: 500;
-  line-height: 1.22;
-  letter-spacing: -0.025em;
-  transform: none;
+  font-size: clamp(17px, 1.4vw, 21px);
+  line-height: 1.65;
+  color: #353535;
 }
-@media (min-width: 768px) {
-  .home-introduction p {
-    max-width: none;
-    white-space: nowrap;
+.post-body .profile-home .home-introduction {
+  display: grid;
+  grid-template-columns: 44% 50%;
+  gap: 6%;
+  align-items: center;
+}
+.post-body .profile-home img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+.post-body .profile-home .home-definition {
+  margin-top: clamp(64px, 10vw, 150px);
+}
+@media (max-width: 767px) {
+  .post-body .profile-home .home-introduction {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .post-body .profile-home img {
+    max-width: 420px;
+    margin: auto;
   }
 }
 .about-layout {
