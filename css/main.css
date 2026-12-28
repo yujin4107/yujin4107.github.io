@@ -1221,7 +1221,7 @@ pre code {
   transition: all 0.2s ease-in-out;
 }
 .links-of-author a::before {
-  background: #ff3893;
+  background: #6513ff;
   display: inline-block;
   margin-right: 3px;
   transform: translateY(-2px);
@@ -2727,6 +2727,11 @@ body:has(.profile-home) .back-to-top {
   text-align: left;
   font-family: "Segoe UI", Arial, sans-serif;
   color: #161616;
+}
+@media (min-width: 768px) {
+  .post-body .profile-home {
+    margin-top: -3cm;
+  }
 }
 .post-body .profile-home h1,
 .post-body .profile-home h2 {
