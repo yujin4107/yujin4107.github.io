@@ -160,6 +160,30 @@
 
     <div class="main-inner page posts-expand">
 
+    
+      <style>
+        .projects-back {
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          width: 44px;
+          height: 44px;
+          border: 0;
+          color: #555;
+          position: relative;
+          z-index: 2;
+        }
+        .projects-back:hover { color: #111; }
+        @media (min-width: 768px) {
+          .projects-back { position: fixed; top: 1.35rem; left: 2rem; z-index: 101; }
+        }
+      </style>
+      <a class="projects-back" href="/projects/" aria-label="Back to Projects" title="Back to Projects">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 12H4m7-7-7 7 7 7"/>
+        </svg>
+      </a>
+    
 
     
     
