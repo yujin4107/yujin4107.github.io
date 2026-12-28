@@ -17,15 +17,15 @@
 
 <script class="next-config" data-name="main" type="application/json">{"hostname":"yujin.website","root":"/","images":"/images","scheme":"Mist","darkmode":false,"version":"8.23.0","exturl":false,"sidebar":{"position":"left","width_expanded":250,"width_dual_column":200,"display":"hide","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"Searching...","empty":"We didn't find any results for the search: ${query}","hits_time":"${hits} results found in ${time} ms","hits":"${hits} results found"}}</script><script src="/js/config.js" defer></script>
 
-    <meta name="description" content="Evaluate an AI-integrated trucking fleet management system:user experience, safety, and productivity  Time: April – August 2026 Role: Intern researcher Goal: Evaluate the user experience, safety, and">
+    <meta name="description" content="UX evaluation of an AI-integrated trucking fleet management system through heuristic analysis, a driving simulator study, and interviews with truck drivers.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Evaluate an AI-integrated trucking fleet management system">
+<meta property="og:title" content="UX evaluation of an AI-integrated trucking fleet management system">
 <meta property="og:url" content="http://yujin.website/projects/trucking-fleet-evaluation/">
 <meta property="og:site_name" content="Yujin Li">
-<meta property="og:description" content="Evaluate an AI-integrated trucking fleet management system:user experience, safety, and productivity  Time: April – August 2026 Role: Intern researcher Goal: Evaluate the user experience, safety, and">
+<meta property="og:description" content="UX evaluation of an AI-integrated trucking fleet management system through heuristic analysis, a driving simulator study, and interviews with truck drivers.">
 <meta property="og:locale" content="en_US">
-<meta property="article:published_time" content="2026-11-29T22:07:18.272Z">
-<meta property="article:modified_time" content="2026-11-29T22:07:18.272Z">
+<meta property="article:published_time" content="2026-12-28T17:16:45.243Z">
+<meta property="article:modified_time" content="2026-12-28T17:16:45.243Z">
 <meta property="article:author" content="Lily">
 <meta name="twitter:card" content="summary">
 
@@ -33,10 +33,10 @@
 <link rel="canonical" href="http://yujin.website/projects/trucking-fleet-evaluation/">
 
 
-<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":false,"lang":"en","comments":"","permalink":"http://yujin.website/projects/trucking-fleet-evaluation/","path":"projects/trucking-fleet-evaluation/index.html","title":"Evaluate an AI-integrated trucking fleet management system"}</script>
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":false,"lang":"en","comments":"","permalink":"http://yujin.website/projects/trucking-fleet-evaluation/","path":"projects/trucking-fleet-evaluation/index.html","title":"UX evaluation of an AI-integrated trucking fleet management system"}</script>
 
 <script class="next-config" data-name="calendar" type="application/json">""</script>
-<title>Evaluate an AI-integrated trucking fleet management system | Yujin Li
+<title>UX evaluation of an AI-integrated trucking fleet management system | Yujin Li
 </title>
   
 
@@ -113,7 +113,7 @@
   
   <aside class="sidebar">
 
-    <div class="sidebar-inner sidebar-nav-active sidebar-toc-active">
+    <div class="sidebar-inner sidebar-overview-active">
       <ul class="sidebar-nav">
         <li class="sidebar-nav-toc">
           Table of Contents
@@ -126,7 +126,6 @@
       <div class="sidebar-panel-container">
         <!--noindex-->
         <div class="post-toc-wrap sidebar-panel">
-            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">Evaluate an AI-integrated trucking fleet management system:user experience, safety, and productivity</span></a></li></ol></div>
         </div>
         <!--/noindex-->
 
@@ -193,18 +192,82 @@
       
       
       <div class="post-body">
-          <article class="product-evaluation">
-<h1>Evaluate an AI-integrated trucking fleet management system:<br>user experience, safety, and productivity</h1>
-<ul class="product-evaluation-summary">
-<li><strong>Time:</strong> April – August 2026</li>
-<li><strong>Role:</strong> Intern researcher</li>
-<li><strong>Goal:</strong> Evaluate the user experience, safety, and productivity of the system, and provide iterative guidance for the development team.</li>
-<li><strong>Detailed work:</strong></li>
+          <style>
+.post-body .fleet-study {
+  width: min(calc(100% + 6cm), calc(100vw - 3rem));
+  max-width: calc(820px + 6cm);
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  box-sizing: border-box;
+  font: clamp(17px, 1.6vw, 21px)/1.35 "Segoe UI", Arial, sans-serif;
+  text-align: left;
+  color: #111;
+}
+.post-body .fleet-study h1 {
+  margin: 0 0 1.4em;
+  text-align: center;
+  font: bold clamp(23px, 2vw, 25px)/1.25 "Segoe UI", Arial, sans-serif;
+  text-wrap: balance;
+  letter-spacing: -.025em;
+}
+.fleet-study .study-summary {
+  max-width: 29em;
+  margin-left: auto;
+  padding-left: 2.3em;
+  text-indent: -2.3em;
+  text-align: left;
+  font-size: 1.25em;
+  margin-bottom: 1em;
+}
+.study-summary::before {
+  content: "";
+  display: inline-block;
+  vertical-align: middle;
+  width: 2em;
+  margin-right: .3em;
+  border-top: 2px solid;
+}
+.post-body .fleet-study h2 {
+  font: inherit;
+  font-weight: 700;
+  display: list-item;
+  list-style: disc outside;
+  margin: 2.4em 0 .65em 1.25em;
+  border: none;
+  padding: 0;
+}
+.fleet-study .study-summary + h2 { margin-top: 0; }
+.fleet-study h2::marker { font-size: .8em; }
+.fleet-study h2 + p, .fleet-study h2 + ul { margin: 0 0 0 1.25em; }
+.fleet-study ul { padding-left: 1.5em; list-style: circle outside; }
+.fleet-study li + li { margin-top: .6em; }
+body:has(.fleet-study) .sidebar-toggle, body:has(.fleet-study) .back-to-top { display: none; }
+@media (max-width: 767px) {
+  .post-body .fleet-study { width: 100%; }
+  .fleet-study .study-summary { text-align: left; font-size: 1.1em; }
+}
+</style>
+
+<article class="fleet-study">
+<h1>UX evaluation of an AI-integrated trucking fleet management system</h1>
+<p class="study-summary">User experience, safety, productivity. Heuristic analysis, quantitative research, and qualitative research.</p>
+<h2>Product</h2>
+<p>An AI-integrated trucking fleet management system</p>
+<h2>Objectives</h2>
+<p>Evaluate the product in terms of user experience, safety, and productivity, identify problems, and guide the developer’s next iteration.</p>
+<h2>Methods and procedures</h2>
+<ul>
+<li>Expert UX evaluation of the product’s UI. Walked through the UI flow using the mock simulator, evaluated the UI and user experience against UX principles and standards, and provided feedback for the next product iteration.</li>
+<li>Quantitative research. Established quantitative measures of user experience, safety, and productivity. Created simulated driving scenarios and tasks, then conducted a simulator study to compare the product with a competing product.</li>
+<li>Qualitative research. Designed a semi-structured interview and interviewed truck drivers to collect feedback and suggestions after they used the product.</li>
 </ul>
-<ol class="product-evaluation-work">
-<li>UX heuristic evaluation</li>
-<li>Driving simulator study</li>
-</ol>
+<h2>Deliverables</h2>
+<ul>
+<li>UX evaluation report. Identified 9 issues that hinder user experience and suggested an improvement for each.</li>
+<li>Simulated driving study report. Quantitatively compared the two products and identified which functions performed better than those of the competing product.</li>
+<li>Interview study report. Gathered constructive feedback from experienced truck drivers and identified the product’s key problems and biggest advantages.</li>
+</ul>
 </article>
 
       </div>
@@ -212,10 +275,6 @@
       
       
     </div>
-  <ul class="breadcrumb">
-            <li><a href="/projects/">PROJECTS</a></li>
-          <li>TRUCKING-FLEET-EVALUATION</li>
-  </ul>
 
     
     
