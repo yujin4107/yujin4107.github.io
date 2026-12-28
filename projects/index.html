@@ -25,7 +25,7 @@
 <meta property="og:description" content="Human factors research and UX projects by year.">
 <meta property="og:locale" content="en_US">
 <meta property="article:published_time" content="2026-11-22T05:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-28T16:31:06.650Z">
+<meta property="article:modified_time" content="2026-12-28T16:36:45.102Z">
 <meta property="article:author" content="Lily">
 <meta name="twitter:card" content="summary">
 
@@ -174,7 +174,14 @@ body:has(.project-timeline) .back-to-top { display: none; }
 .project-timeline .post-content .post-header { text-align: left; line-height: 1.65; padding-bottom: .35rem; }
 .project-timeline .post-content .post-header .post-title { font: inherit; }
 .project-timeline .post-content .post-title-link { display: block; }
-.project-timeline .post-content .post-title-link:hover { color: #111; }
+.project-timeline .post-content .post-header { transition: border-bottom-color .2s ease-in-out; }
+.project-timeline .post-content .post-header::before { transition: background-color .2s ease-in-out; }
+.project-timeline .post-content .post-header:is(:hover, :active, :focus-within) { border-bottom-color: #666; }
+.project-timeline .post-content .post-header:is(:hover, :active, :focus-within)::before { background-color: #222; }
+@media (prefers-reduced-motion: reduce) {
+  .project-timeline .post-content .post-header,
+  .project-timeline .post-content .post-header::before { transition: none; }
+}
 @media (max-width: 767px) {
   .project-timeline .post-content .collection-year { margin: 2rem 0; }
 }
