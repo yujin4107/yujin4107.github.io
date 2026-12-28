@@ -1221,7 +1221,7 @@ pre code {
   transition: all 0.2s ease-in-out;
 }
 .links-of-author a::before {
-  background: #dd82a1;
+  background: #cc4fdb;
   display: inline-block;
   margin-right: 3px;
   transform: translateY(-2px);
@@ -2825,7 +2825,8 @@ body:has(.about-layout) .back-to-top,
 }
 .about-intro-card,
 .about-details {
-  background: #f0f1f1;
+  background: #fff;
+  border: 1px solid #cdd6d8;
   padding: clamp(20px, 2.6vw, 40px);
 }
 .about-intro-card p {
