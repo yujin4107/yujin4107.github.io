@@ -26,7 +26,7 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="http://yujin.website/images/five-senses.png">
 <meta property="article:published_time" content="2025-04-20T17:35:06.000Z">
-<meta property="article:modified_time" content="2026-12-28T17:43:29.081Z">
+<meta property="article:modified_time" content="2026-12-28T17:48:29.000Z">
 <meta property="article:author" content="Lily">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="http://yujin.website/images/five-senses.png">
@@ -197,7 +197,11 @@
 
 <style>
 .post-body .home-paper {
-  margin: 0 auto 5rem;
+  width: min(86vw, 1200px);
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0 0 5rem;
   color: #353535;
   font: clamp(17px, 1.4vw, 20px)/1.7 "Segoe UI", Arial, sans-serif;
   text-align: left;
@@ -209,6 +213,7 @@
   color: #161616;
 }
 .post-body .home-paper h2 {
+  text-align: left;
   font-size: clamp(26px, 2.4vw, 36px);
   font-weight: 400;
   margin: 0 0 1.25rem;
